@@ -12,6 +12,9 @@ Resolution:
   3.3V/15 = 0.22V per step
 
 DAC driver controls the 
+
 Piano.c is the input driver for the buttons
+
 Sounds.c creates the waveforms using a systick timer and interrupts to change the pitch
+
 Main.c continuously polls for inputs and to either keep the same note or play a different key
