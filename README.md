@@ -1,6 +1,7 @@
 # Digital-Piano-DAC
 
 Demo: https://youtu.be/Zb9CAznKOMo
+
 This project implements a 4-bit Digital-to-Analog Converter (DAC) and a 3-key digital piano. Using a binary-weighted resistor network and periodic SysTick timer
 interrupts, the microcontroller plays clean analog sine waves corresponding to musical notes
 The DAC converts a 4-bit digital value (0 to 15) driven by Port B into an analog voltage ranging from 0V to 3.3V. 
