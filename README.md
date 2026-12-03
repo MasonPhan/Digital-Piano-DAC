@@ -11,7 +11,7 @@ Analog output voltage equation:
 Resolution:
   3.3V/15 = 0.22V per step
 
-DAC driver controls the 
+DAC driver controls the digital outputs
 
 Piano.c is the input driver for the buttons
 
